@@ -1,6 +1,6 @@
 # Exporting
 
-All exporting operations (including batches) use the parameters defined in the "Export" section of any render screen. This page details each option in what is does and what values are acceptable.
+All exporting operations (including batches) use the parameters defined in the "Export" section of every render screen. This page details each option in what is does and what values are acceptable.
 
 ***
 ### Background Color

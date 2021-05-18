@@ -11,7 +11,7 @@ This is the color the background of all renders will be. This is automagically k
 If this option is unchecked, all renders will simply be screenshots of the gui with the background keyed away. This however means that you're limited to the vertical resolution of your monitor. Should you need bigger, or smaller for that matter, resolutions you can enable the external renderer which uses the resolution you specify in the *Renderer Resolution* field.
 
 ### Renderer Resolution
-The resolution the external renderer uses. This has to be a power of two under normal conditions, to ensure nice scaling. If you want to try higher resolutions than 16384x16384, or non powers of two, use `/isorender insanity` to enable those. Be warned however, that this can easily crash your client if you go too far.
+The resolution the external renderer uses. This has to be a power of two under normal conditions, to ensure nice scaling. If you want to try higher resolutions than 16384x16384, or non powers of two, use `/isorender insanity` to enable those. Be warned however, this can easily crash your client if you go too far.
 
 ***
 ### Allow Multiple Export Jobs

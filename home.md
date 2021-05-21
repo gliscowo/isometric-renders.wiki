@@ -11,6 +11,6 @@ Working with large images is pretty processing intensive, meaning that resolutio
 ## Convenience Hotkeys
 You might want to perform batch operations like rendering blocks, items or atlases on sets of items that are not necessarily a creative tab. To do this, you can simply use the following hotkeys while in any inventory.
 
- - `SHIFT + F12` to render an atlas
- - `CONTROL + F12` to perform a batch render of all blocks
- - `ALT + F12` to perform a batch render of all items
+ - `SHIFT + F12` to render an atlas of all items in that inventory
+ - `CONTROL + F12` to perform a batch render of all blocks in that inventory
+ - `ALT + F12` to perform a batch render of all items in that inventory

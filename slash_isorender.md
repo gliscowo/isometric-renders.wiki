@@ -39,7 +39,7 @@ Examples:
 
 ***
 ### `/isorender area`
-Takes two coordinate arguments and renders the area between those. For the sake of simplicity, this is currently not culled, meaning that rendering a few thousand blocks and over will start to lag.
+Takes two coordinate arguments and renders the area between those. This does currently not support either block entities renderers or entities and just renders the blocks as they are in the world.
 
 Example: 
 

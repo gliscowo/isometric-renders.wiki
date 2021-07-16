@@ -16,4 +16,4 @@ You might want to perform batch operations like rendering blocks, items or atlas
  - `ALT + F12` to perform a batch render of all items in that inventory
 
 ***
-To speed up the process of creating an area render and to see visually whats going on, you can use the keybind called `[ISO] Select Area`. It will let you select the two corners of the area you want to render. You can then use `/isorender area` without further arguments to render that selection.
+To speed up the process of creating an area render and to see visually whats going on, you can use the keybind called `[ISO] Select Area`. It will let you select the two corners of the area you want to render. You can then use `/isorender area` without further arguments to render that selection. To clear you selection, use the keybind while sneaking.
